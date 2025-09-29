@@ -1,0 +1,56 @@
+const mongoose = require('mongoose');
+const MockBase = require('./MockBase');
+const mockUsers = new Map();
+
+class MockUser extends MockBase {
+  constructor(data) {
+    super({
+      _id: data._id || new mongoose.Types.ObjectId(),
+      name: data.name,
+      email: data.email,
+      password: data.password,
+      role: data.role || 'user',
+      createdAt: data.createdAt || new Date(),
+      updatedAt: data.updatedAt || new Date(),
+    });
+
+    this.comparePassword = async function(password) {
+      return this.password === password;
+    };
+
+    this.save = async function() {
+      mockUsers.set(this._id.toString(), this);
+      return this;
+    };
+
+    this.toString = function() {
+      return this._id.toString();
+    };
+  }
+}
+
+MockUser.create = async (data) => {
+  const user = new MockUser(data);
+  await user.save();
+  return user;
+};
+
+MockUser.findOne = (query) => {
+  let user = null;
+  
+  if (query._id) {
+    user = mockUsers.get(query._id.toString());
+  } else if (query.email) {
+    user = Array.from(mockUsers.values()).find(u => u.email === query.email);
+  }
+
+  if (!user) return Promise.resolve(null);
+
+  return Promise.resolve(new MockUser(user));
+};
+
+MockUser._reset = () => {
+  mockUsers.clear();
+};
+
+module.exports = MockUser;

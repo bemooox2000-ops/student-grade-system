@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2a$10$Xs9UqPLvOYZdKc34XiR4YuawJy1/FIfCTJfS4fpoqfNheHsjDRF3a",
+      "role": "user",
+      "createdAt": "2025-09-28T23:16:39.533Z",
+      "updatedAt": "2025-09-28T23:16:39.533Z"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "error": "Error",
+    "success": "Success",
+    "back": "Back"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize system settings and preferences",
+    "appearance": {
+      "title": "Appearance",
+      "subtitle": "Customize the look and feel of the system",
+      "theme": "Theme",
+      "themes": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System"
+      },
+      "fontSize": "Font Size",
+      "fontSizes": {
+        "small": "Small",
+        "normal": "Normal",
+        "large": "Large"
+      }
+    },
+    "language": {
+      "title": "Language",
+      "subtitle": "Change the interface language",
+      "select": "Select language",
+      "languages": {
+        "ar": "العربية",
+        "en": "English"
+      }
+    },
+    "interface": {
+      "title": "Interface",
+      "subtitle": "Customize data display and organization",
+      "itemsPerPage": "Items per page",
+      "sortBy": "Sort by",
+      "showGradeColors": "Show grade colors"
+    },
+    "security": {
+      "title": "Security",
+      "subtitle": "Manage security and privacy settings",
+      "twoFactor": "Two-factor authentication",
+      "sessionTimeout": "Session timeout"
+    },
+    "system": {
+      "title": "System",
+      "subtitle": "Core system settings",
+      "totalWeeks": "Total weeks in semester",
+      "maxGrade": "Maximum grade",
+      "passGrade": "Passing grade"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "students": "Students",
+    "groups": "Groups",
+    "grades": "Grades",
+    "overview": "Overview"
+  }
+}

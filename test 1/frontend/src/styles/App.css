@@ -1,0 +1,36 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  direction: rtl;
+  text-align: right;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* RTL support for common elements */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  text-align: right;
+  direction: rtl;
+}
+
+/* RTL support for buttons with icons */
+button svg,
+a svg {
+  margin-left: 0.5rem;
+  margin-right: 0;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 15px;
+  }
+}

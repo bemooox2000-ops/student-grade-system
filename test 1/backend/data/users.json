@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "أحمد محمد",
+      "email": "ahmed@test.com",
+      "password": "$2a$10$XQWKHpOykwpsVKEb6oLcUeVjZKX0MLV0cPKqQrEJitNeveH8RcUbS",
+      "role": "admin",
+      "createdAt": "2025-09-29T00:00:00.000Z",
+      "updatedAt": "2025-09-29T00:00:00.000Z"
+    }
+  ]
+}
